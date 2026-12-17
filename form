@@ -33,4 +33,12 @@
 <br><br>
 <button type="submit" style="background-color: darkgreen; color: white; padding: 10px 20px;
 
+ border: none; cursor: pointer;">Submit</button> </form>
+</section>
+<section style="margin-top: 24px;">
+<p>Email: <a href="mailto:info@example.com" style="color: darkgreen;">info@example.com</ a></p>
+</section>
+</main>
+</body>
+</html>
  
